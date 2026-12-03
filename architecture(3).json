@@ -1,0 +1,16 @@
+{
+  "nom": "Dashboard Scope",
+  "type": "dashboard",
+  "technos": [
+    "HTML5",
+    "CSS3",
+    "JS vanilla"
+  ],
+  "fonctionnalites": [
+    "Suivi du chiffre d'affaires",
+    "Filtres par période",
+    "Top produits",
+    "Comparaison période précédente"
+  ],
+  "offline": true
+}

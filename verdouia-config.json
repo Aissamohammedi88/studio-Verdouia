@@ -1,0 +1,142 @@
+{
+  "providers": [
+    {
+      "id": "ollama",
+      "nom": "Ollama (local)",
+      "type": "ollama",
+      "url": "http://localhost:11434/v1",
+      "cle": "",
+      "modeles": [
+        "qwen2.5-coder:7b",
+        "llama3.1:8b",
+        "mistral:7b",
+        "gemma2:9b"
+      ],
+      "actif": false,
+      "prio": 1,
+      "lat": 0
+    },
+    {
+      "id": "gemini",
+      "nom": "Google Gemini",
+      "type": "gemini",
+      "url": "https://generativelanguage.googleapis.com/v1beta",
+      "cle": "",
+      "modeles": [
+        "gemini-2.5-flash",
+        "gemini-2.5-pro",
+        "gemini-2.0-flash"
+      ],
+      "actif": false,
+      "prio": 2,
+      "lat": 0
+    },
+    {
+      "id": "openrouter",
+      "nom": "OpenRouter (Grok, Qwen, Mistral…)",
+      "type": "openai",
+      "url": "https://openrouter.ai/api/v1",
+      "cle": "",
+      "modeles": [
+        "x-ai/grok-4-fast",
+        "qwen/qwen3-coder",
+        "mistralai/mistral-large",
+        "deepseek/deepseek-chat"
+      ],
+      "actif": false,
+      "prio": 3,
+      "lat": 0
+    },
+    {
+      "id": "xai",
+      "nom": "xAI — Grok",
+      "type": "openai",
+      "url": "https://api.x.ai/v1",
+      "cle": "",
+      "modeles": [
+        "grok-4",
+        "grok-code-fast-1",
+        "grok-3-mini"
+      ],
+      "actif": false,
+      "prio": 4,
+      "lat": 0
+    },
+    {
+      "id": "mistral",
+      "nom": "Mistral AI",
+      "type": "openai",
+      "url": "https://api.mistral.ai/v1",
+      "cle": "",
+      "modeles": [
+        "mistral-large-latest",
+        "mistral-small-latest",
+        "codestral-latest"
+      ],
+      "actif": false,
+      "prio": 5,
+      "lat": 0
+    },
+    {
+      "id": "groq",
+      "nom": "Groq (ultra rapide)",
+      "type": "openai",
+      "url": "https://api.groq.com/openai/v1",
+      "cle": "",
+      "modeles": [
+        "llama-3.3-70b-versatile",
+        "qwen/qwen3-32b",
+        "moonshotai/kimi-k2-instruct"
+      ],
+      "actif": false,
+      "prio": 6,
+      "lat": 0
+    },
+    {
+      "id": "qwen",
+      "nom": "Qwen — Alibaba DashScope",
+      "type": "openai",
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "cle": "",
+      "modeles": [
+        "qwen-max",
+        "qwen-plus",
+        "qwen3-coder-plus"
+      ],
+      "actif": false,
+      "prio": 7,
+      "lat": 0
+    },
+    {
+      "id": "deepseek",
+      "nom": "DeepSeek",
+      "type": "openai",
+      "url": "https://api.deepseek.com/v1",
+      "cle": "",
+      "modeles": [
+        "deepseek-chat",
+        "deepseek-reasoner"
+      ],
+      "actif": false,
+      "prio": 8,
+      "lat": 0
+    },
+    {
+      "id": "custom",
+      "nom": "Personnalisé (OpenAI-compatible)",
+      "type": "openai",
+      "url": "",
+      "cle": "",
+      "modeles": [],
+      "actif": false,
+      "prio": 9,
+      "lat": 0
+    }
+  ],
+  "cfg": {
+    "conc": 8,
+    "strategy": "cascade",
+    "slaMs": 240000,
+    "webhook": ""
+  }
+}
